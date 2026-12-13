@@ -1,0 +1,157 @@
+[
+  {
+    "id": "calabresa",
+    "name": "Calabresa",
+    "category": "tradicionais",
+    "tag": "Tradicional • 8 fatias",
+    "price": 52.0,
+    "description": "Molho de tomate, muçarela, calabresa fatiada, cebola e orégano.",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "mussarela",
+    "name": "Mussarela",
+    "category": "tradicionais",
+    "tag": "Tradicional • 8 fatias",
+    "price": 50.0,
+    "description": "Molho de tomate, farta camada de muçarela, rodelas de tomate e orégano.",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "portuguesa",
+    "name": "Portuguesa",
+    "category": "tradicionais",
+    "tag": "Tradicional • 8 fatias",
+    "price": 56.0,
+    "description": "Muçarela, presunto, ovos, cebola, pimentão, azeitonas e orégano.",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "frango-catupiry",
+    "name": "Frango com Catupiry",
+    "category": "tradicionais",
+    "tag": "Tradicional • 8 fatias",
+    "price": 55.0,
+    "description": "Frango desfiado temperado, requeijão cremoso tipo Catupiry, milho e orégano.",
+    "image": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "marguerita",
+    "name": "Marguerita",
+    "category": "tradicionais",
+    "tag": "Tradicional • 8 fatias",
+    "price": 52.0,
+    "description": "Molho de tomate, muçarela, tomate fresco, manjericão e parmesão.",
+    "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "strogonoff-carne",
+    "name": "Strogonoff de Carne",
+    "category": "especiais",
+    "tag": "Especial • 8 fatias",
+    "price": 62.0,
+    "description": "Tiras de carne ao molho cremoso de strogonoff, champignon, muçarela e batata palha.",
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "strogonoff-frango",
+    "name": "Strogonoff de Frango",
+    "category": "especiais",
+    "tag": "Especial • 8 fatias",
+    "price": 60.0,
+    "description": "Cubos de frango ao molho cremoso de strogonoff, muçarela e batata palha.",
+    "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "quatro-queijos",
+    "name": "Quatro Queijos",
+    "category": "especiais",
+    "tag": "Especial • 8 fatias",
+    "price": 59.0,
+    "description": "Muçarela, provolone, parmesão e requeijão cremoso gratinados.",
+    "image": "https://images.unsplash.com/photo-1548365328-8c6db3220e4c?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "bacon-milho",
+    "name": "Bacon com Milho & Cheddar",
+    "category": "especiais",
+    "tag": "Especial • 8 fatias",
+    "price": 58.0,
+    "description": "Bacon crocante, muçarela, milho verde e cobertura cremosa de cheddar.",
+    "image": "https://images.unsplash.com/photo-1593560708920-610da1c027a5?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "chocolate-morango",
+    "name": "Chocolate com Morango",
+    "category": "doces",
+    "tag": "Doce • 8 fatias",
+    "price": 56.0,
+    "description": "Chocolate ao leite cremoso com morangos frescos selecionados.",
+    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "brigadeiro-granulado",
+    "name": "Brigadeiro",
+    "category": "doces",
+    "tag": "Doce • 8 fatias",
+    "price": 54.0,
+    "description": "Brigadeiro cremoso da casa finalizado com granulado.",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
+  },
+  {
+    "id": "maionese-caseira",
+    "name": "Maionese Caseira Temperada (Pote)",
+    "category": "bebidas",
+    "tag": "Maionese • Extra",
+    "price": 8.0,
+    "description": "Porção extra de maionese caseira temperada, cremosa e bem gelada.",
+    "image": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "refri-2l",
+    "name": "Refrigerante 2 Litros",
+    "category": "bebidas",
+    "tag": "Bebida • 2L",
+    "price": 15.0,
+    "description": "Coca-Cola, Guaraná Antarctica ou Fanta bem gelados (2L).",
+    "image": "https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "refri-lata",
+    "name": "Refrigerante Lata 350ml",
+    "category": "bebidas",
+    "tag": "Bebida • 350ml",
+    "price": 6.0,
+    "description": "Opções em lata trincando para acompanhar seu pedido.",
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "suco-natural",
+    "name": "Suco Natural / Polpa Gelada",
+    "category": "bebidas",
+    "tag": "Bebida • Gelada",
+    "price": 10.0,
+    "description": "Suco gelado e refrescante preparado na hora.",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "agua-mineral",
+    "name": "Água Mineral (Sem / Com Gás)",
+    "category": "bebidas",
+    "tag": "Bebida • 500ml",
+    "price": 4.0,
+    "description": "Garrafa 500ml gelada, com ou sem gás.",
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=80"
+  }
+]
