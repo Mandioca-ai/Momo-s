@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momo's Pizzaria &amp; Massas — Cardápio Digital | Cáceres - MT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <span class="badge-local">Cáceres &bull; Mato Grosso</span>
+        <span class="badge-status">Delivery &amp; Retirada</span>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Massas Artesanais &bull; Forno Quentinho</p>
+        <h1>Momo's Pizzaria</h1>
+        <p class="subtitle">
+          Pizzas grandes de 8 fatias (até 2 ou 3 sabores), bordas, maionese caseira temperada,
+          porções e bebidas geladas em Cáceres - MT.
+        </p>
+        <div class="hero-actions">
+          <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+          <a href="#montagem" class="btn btn-ghost">Regras de Montagem</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="cardapio" class="container main-content">
+    <section class="controls" aria-label="Filtros e busca do cardápio">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-category="todas" role="tab" aria-selected="true">Todas</button>
+        <button class="tab-btn" data-category="tradicionais" role="tab" aria-selected="false">Pizzas Tradicionais</button>
+        <button class="tab-btn" data-category="especiais" role="tab" aria-selected="false">Pizzas Especiais</button>
+        <button class="tab-btn" data-category="doces" role="tab" aria-selected="false">Pizzas Doces</button>
+        <button class="tab-btn" data-category="bebidas" role="tab" aria-selected="false">Bebidas &amp; Maionese</button>
+      </div>
+      <div class="search-box">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Buscar sabor, bebida ou maionese..."
+          aria-label="Buscar no cardápio"
+        />
+      </div>
+    </section>
+
+    <section id="montagem" class="info-strip">
+      <div class="info-card">
+        <strong>Pizza Grande (8 fatias)</strong>
+        <span>Monte com até 2 ou 3 sabores no mesmo pedido.</span>
+      </div>
+      <div class="info-card">
+        <strong>Maionese Caseira &amp; Extras</strong>
+        <span>Potinhos extras de maionese temperada e bordas recheadas.</span>
+      </div>
+      <div class="info-card">
+        <strong>Atendimento em Cáceres - MT</strong>
+        <span>Delivery rápido e retirada no balcão.</span>
+      </div>
+    </section>
+
+    <section id="menuGrid" class="menu-grid" aria-live="polite"></section>
+    <p class="note" id="feedbackMsg" role="status"></p>
+  </main>
+
+  <aside class="order-bar" id="orderBar" aria-label="Resumo do pedido">
+    <div class="container order-bar-inner">
+      <div>
+        <span class="order-label">Itens selecionados: <strong id="selectedCount">0</strong></span>
+        <span class="order-total" id="selectedTotal">R$ 0,00</span>
+      </div>
+      <div class="order-actions">
+        <button type="button" id="clearOrderBtn" class="btn btn-small btn-outline">Limpar</button>
+        <button type="button" id="copyWhatsAppBtn" class="btn btn-small btn-primary">Copiar Pedido WhatsApp</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Momo's Pizzaria</strong> &bull; Cáceres, MT &bull; Pizzas, Maionese Caseira e Bebidas.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
