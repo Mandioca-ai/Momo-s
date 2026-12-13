@@ -13,19 +13,19 @@
   <header class="hero">
     <div class="container">
       <div class="topbar">
-        <span class="badge-local">Cáceres • Mato Grosso</span>
+        <span class="badge-local">Cáceres &bull; Mato Grosso</span>
         <span class="badge-status">Delivery &amp; Retirada</span>
       </div>
       <div class="hero-content">
         <p class="eyebrow">Massas Artesanais &bull; Forno Quentinho</p>
         <h1>Momo's Pizzaria</h1>
         <p class="subtitle">
-          Cardápio digital inspirado nos melhores menus gastronômicos: pizzas grandes de 8 fatias
-          (até 2 ou 3 sabores), maionese caseira temperada e bebidas geladas em Cáceres - MT.
+          Pizzas grandes de 8 fatias (até 2 ou 3 sabores), bordas, maionese caseira temperada,
+          porções e bebidas geladas em Cáceres - MT.
         </p>
         <div class="hero-actions">
           <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
-          <a href="#como-publicar" class="btn btn-ghost">Publicar no GitHub</a>
+          <a href="#montagem" class="btn btn-ghost">Regras de Montagem</a>
         </div>
       </div>
     </div>
@@ -35,36 +35,38 @@
     <section class="controls" aria-label="Filtros e busca do cardápio">
       <div class="tabs" role="tablist">
         <button class="tab-btn active" data-category="todas" role="tab" aria-selected="true">Todas</button>
-        <button class="tab-btn" data-category="tradicionais" role="tab" aria-selected="false">Tradicionais</button>
-        <button class="tab-btn" data-category="especiais" role="tab" aria-selected="false">Especiais</button>
-        <button class="tab-btn" data-category="acompanhamentos" role="tab" aria-selected="false">Maionese &amp; Bebidas</button>
+        <button class="tab-btn" data-category="tradicionais" role="tab" aria-selected="false">Pizzas Tradicionais</button>
+        <button class="tab-btn" data-category="especiais" role="tab" aria-selected="false">Pizzas Especiais</button>
+        <button class="tab-btn" data-category="doces" role="tab" aria-selected="false">Pizzas Doces</button>
+        <button class="tab-btn" data-category="bebidas" role="tab" aria-selected="false">Bebidas &amp; Maionese</button>
       </div>
       <div class="search-box">
         <input
           type="search"
           id="searchInput"
-          placeholder="Buscar sabor, ingrediente ou bebida..."
+          placeholder="Buscar sabor, bebida ou maionese..."
           aria-label="Buscar no cardápio"
         />
       </div>
     </section>
 
-    <section class="info-strip">
+    <section id="montagem" class="info-strip">
       <div class="info-card">
         <strong>Pizza Grande (8 fatias)</strong>
-        <span>Escolha até 2 ou 3 sabores no mesmo pedido.</span>
+        <span>Monte com até 2 ou 3 sabores no mesmo pedido.</span>
       </div>
       <div class="info-card">
-        <strong>Montagem &amp; Pedido</strong>
-        <span>Simule seu pedido e gere a mensagem pronta para WhatsApp.</span>
+        <strong>Maionese Caseira &amp; Extras</strong>
+        <span>Potinhos extras de maionese temperada e bordas recheadas.</span>
       </div>
       <div class="info-card">
-        <strong>Localização</strong>
-        <span>Região do DNER / Cáceres - MT.</span>
+        <strong>Atendimento em Cáceres - MT</strong>
+        <span>Delivery rápido e retirada no balcão.</span>
       </div>
     </section>
 
     <section id="menuGrid" class="menu-grid" aria-live="polite"></section>
+    <p class="note" id="feedbackMsg" role="status"></p>
   </main>
 
   <aside class="order-bar" id="orderBar" aria-label="Resumo do pedido">
@@ -80,19 +82,9 @@
     </div>
   </aside>
 
-  <section id="como-publicar" class="container publish-guide">
-    <h2>Como publicar este cardápio na sua conta do GitHub</h2>
-    <ol>
-      <li>Crie um repositório público no GitHub (por exemplo, <code>cardapio-momos-caceres</code>).</li>
-      <li>Envie os arquivos <code>index.html</code>, <code>style.css</code>, <code>app.js</code> e <code>data/cardapio.json</code> para a branch principal (<code>main</code>).</li>
-      <li>Vá em <strong>Settings &rarr; Pages</strong>, escolha <strong>Deploy from a branch</strong> (<code>main</code> / <code>/ (root)</code>) e aguarde o link do GitHub Pages ficar ativo.</li>
-    </ol>
-    <p class="note" id="feedbackMsg" role="status"></p>
-  </section>
-
   <footer class="footer">
     <div class="container">
-      <p><strong>Momo's Pizzaria</strong> — Cáceres, MT &bull; Projeto de Cardápio Web Responsivo.</p>
+      <p><strong>Momo's Pizzaria</strong> &bull; Cáceres, MT &bull; Pizzas, Maionese Caseira e Bebidas.</p>
     </div>
   </footer>
 
