@@ -7,7 +7,7 @@
     "price": 52.0,
     "description": "Molho de tomate, muçarela, calabresa fatiada, cebola e orégano.",
     "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "mussarela",
@@ -17,7 +17,7 @@
     "price": 50.0,
     "description": "Molho de tomate, farta camada de muçarela, rodelas de tomate e orégano.",
     "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "portuguesa",
@@ -27,7 +27,7 @@
     "price": 56.0,
     "description": "Muçarela, presunto, ovos, cebola, pimentão, azeitonas e orégano.",
     "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "frango-catupiry",
@@ -37,7 +37,7 @@
     "price": 55.0,
     "description": "Frango desfiado temperado, requeijão cremoso tipo Catupiry, milho e orégano.",
     "image": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "marguerita",
@@ -47,7 +47,7 @@
     "price": 52.0,
     "description": "Molho de tomate, muçarela, tomate fresco, manjericão e parmesão.",
     "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "strogonoff-carne",
@@ -57,7 +57,7 @@
     "price": 62.0,
     "description": "Tiras de carne ao molho cremoso de strogonoff, champignon, muçarela e batata palha.",
     "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "strogonoff-frango",
@@ -67,7 +67,7 @@
     "price": 60.0,
     "description": "Cubos de frango ao molho cremoso de strogonoff, muçarela e batata palha.",
     "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "quatro-queijos",
@@ -77,7 +77,7 @@
     "price": 59.0,
     "description": "Muçarela, provolone, parmesão e requeijão cremoso gratinados.",
     "image": "https://images.unsplash.com/photo-1548365328-8c6db3220e4c?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "bacon-milho",
@@ -87,7 +87,7 @@
     "price": 58.0,
     "description": "Bacon crocante, muçarela, milho verde e cobertura cremosa de cheddar.",
     "image": "https://images.unsplash.com/photo-1593560708920-610da1c027a5?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "chocolate-morango",
@@ -97,7 +97,7 @@
     "price": 56.0,
     "description": "Chocolate ao leite cremoso com morangos frescos selecionados.",
     "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "brigadeiro-granulado",
@@ -107,7 +107,7 @@
     "price": 54.0,
     "description": "Brigadeiro cremoso da casa finalizado com granulado.",
     "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
-    "model3d": "assets/pizza.glb"
+    "model3d": "pizza.glb"
   },
   {
     "id": "maionese-caseira",
