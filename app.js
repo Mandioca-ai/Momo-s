@@ -6,7 +6,8 @@ const FALLBACK_MENU = [
     "tag": "Tradicional • 8 fatias",
     "price": 52.0,
     "description": "Molho de tomate, muçarela, calabresa fatiada, cebola e orégano.",
-    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "mussarela",
@@ -15,7 +16,8 @@ const FALLBACK_MENU = [
     "tag": "Tradicional • 8 fatias",
     "price": 50.0,
     "description": "Molho de tomate, farta camada de muçarela, rodelas de tomate e orégano.",
-    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "portuguesa",
@@ -24,7 +26,8 @@ const FALLBACK_MENU = [
     "tag": "Tradicional • 8 fatias",
     "price": 56.0,
     "description": "Muçarela, presunto, ovos, cebola, pimentão, azeitonas e orégano.",
-    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "frango-catupiry",
@@ -33,7 +36,8 @@ const FALLBACK_MENU = [
     "tag": "Tradicional • 8 fatias",
     "price": 55.0,
     "description": "Frango desfiado temperado, requeijão cremoso tipo Catupiry, milho e orégano.",
-    "image": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "marguerita",
@@ -42,7 +46,8 @@ const FALLBACK_MENU = [
     "tag": "Tradicional • 8 fatias",
     "price": 52.0,
     "description": "Molho de tomate, muçarela, tomate fresco, manjericão e parmesão.",
-    "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "strogonoff-carne",
@@ -51,7 +56,8 @@ const FALLBACK_MENU = [
     "tag": "Especial • 8 fatias",
     "price": 62.0,
     "description": "Tiras de carne ao molho cremoso de strogonoff, champignon, muçarela e batata palha.",
-    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "strogonoff-frango",
@@ -60,7 +66,8 @@ const FALLBACK_MENU = [
     "tag": "Especial • 8 fatias",
     "price": 60.0,
     "description": "Cubos de frango ao molho cremoso de strogonoff, muçarela e batata palha.",
-    "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "quatro-queijos",
@@ -69,7 +76,8 @@ const FALLBACK_MENU = [
     "tag": "Especial • 8 fatias",
     "price": 59.0,
     "description": "Muçarela, provolone, parmesão e requeijão cremoso gratinados.",
-    "image": "https://images.unsplash.com/photo-1548365328-8c6db3220e4c?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1548365328-8c6db3220e4c?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "bacon-milho",
@@ -78,7 +86,8 @@ const FALLBACK_MENU = [
     "tag": "Especial • 8 fatias",
     "price": 58.0,
     "description": "Bacon crocante, muçarela, milho verde e cobertura cremosa de cheddar.",
-    "image": "https://images.unsplash.com/photo-1593560708920-610da1c027a5?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1593560708920-610da1c027a5?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "chocolate-morango",
@@ -87,7 +96,8 @@ const FALLBACK_MENU = [
     "tag": "Doce • 8 fatias",
     "price": 56.0,
     "description": "Chocolate ao leite cremoso com morangos frescos selecionados.",
-    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "brigadeiro-granulado",
@@ -96,7 +106,8 @@ const FALLBACK_MENU = [
     "tag": "Doce • 8 fatias",
     "price": 54.0,
     "description": "Brigadeiro cremoso da casa finalizado com granulado.",
-    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "model3d": "assets/pizza.glb"
   },
   {
     "id": "maionese-caseira",
@@ -148,6 +159,7 @@ const FALLBACK_MENU = [
 let menuItems = [...FALLBACK_MENU];
 let activeCategory = "todas";
 let searchQuery = "";
+let activeModalItemId = null;
 const cart = new Map();
 
 const menuGrid = document.getElementById("menuGrid");
@@ -158,6 +170,15 @@ const selectedTotalEl = document.getElementById("selectedTotal");
 const clearOrderBtn = document.getElementById("clearOrderBtn");
 const copyWhatsAppBtn = document.getElementById("copyWhatsAppBtn");
 const feedbackMsg = document.getElementById("feedbackMsg");
+
+const modal3d = document.getElementById("modal3d");
+const modalPizzaViewer = document.getElementById("modalPizzaViewer");
+const modal3dTag = document.getElementById("modal3dTag");
+const modal3dTitle = document.getElementById("modal3dTitle");
+const modal3dDesc = document.getElementById("modal3dDesc");
+const modal3dPrice = document.getElementById("modal3dPrice");
+const modal3dAddBtn = document.getElementById("modal3dAddBtn");
+const closeModal3dBtn = document.getElementById("closeModal3dBtn");
 
 const formatBRL = (value) =>
   Number(value).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -198,7 +219,14 @@ function renderMenu() {
       (item) => `
       <article class="card">
         <div>
-          <img src="${item.image}" alt="${item.name}" class="card-img" loading="lazy" />
+          <div class="card-media">
+            <img src="${item.image}" alt="${item.name}" class="card-img" loading="lazy" />
+            ${
+              item.model3d
+                ? `<button type="button" class="btn-3d-badge view-3d-btn" data-id="${item.id}" aria-label="Ver ${item.name} em 3D">Ver em 3D</button>`
+                : ""
+            }
+          </div>
           <div class="card-body">
             <div class="card-meta">
               <span class="tag">${item.tag}</span>
@@ -221,7 +249,46 @@ function renderMenu() {
   document.querySelectorAll(".add-btn").forEach((btn) => {
     btn.addEventListener("click", () => addItem(btn.dataset.id));
   });
+
+  document.querySelectorAll(".view-3d-btn").forEach((btn) => {
+    btn.addEventListener("click", () => open3dModal(btn.dataset.id));
+  });
 }
+
+function open3dModal(id) {
+  const item = menuItems.find((i) => i.id === id);
+  if (!item || !item.model3d) return;
+
+  activeModalItemId = id;
+  modalPizzaViewer.setAttribute("src", item.model3d);
+  modal3dTag.textContent = item.tag;
+  modal3dTitle.textContent = item.name;
+  modal3dDesc.textContent = item.description;
+  modal3dPrice.textContent = formatBRL(item.price);
+
+  modal3d.hidden = false;
+  modal3d.setAttribute("aria-hidden", "false");
+}
+
+function close3dModal() {
+  modal3d.hidden = true;
+  modal3d.setAttribute("aria-hidden", "true");
+  activeModalItemId = null;
+}
+
+closeModal3dBtn.addEventListener("click", close3dModal);
+modal3d.addEventListener("click", (e) => {
+  if (e.target === modal3d) close3dModal();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !modal3d.hidden) close3dModal();
+});
+modal3dAddBtn.addEventListener("click", () => {
+  if (activeModalItemId) {
+    addItem(activeModalItemId);
+    close3dModal();
+  }
+});
 
 function addItem(id) {
   const item = menuItems.find((i) => i.id === id);

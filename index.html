@@ -3,16 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Momo's Pizzaria &amp; Massas — Cardápio Digital | Cáceres - MT</title>
+  <title>Momo's Pizzaria &amp; Massas — Cardápio Digital 3D | Cáceres - MT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <head>
-  <!-- Seus outros metadados e CSS -->
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
-</head>
-
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 </head>
 <body>
   <header class="hero">
@@ -21,16 +17,36 @@
         <span class="badge-local">Cáceres &bull; Mato Grosso</span>
         <span class="badge-status">Delivery &amp; Retirada</span>
       </div>
-      <div class="hero-content">
-        <p class="eyebrow">Massas Artesanais &bull; Forno Quentinho</p>
-        <h1>Momo's Pizzaria</h1>
-        <p class="subtitle">
-          Pizzas grandes de 8 fatias (até 2 ou 3 sabores), bordas, maionese caseira temperada,
-          porções e bebidas geladas em Cáceres - MT.
-        </p>
-        <div class="hero-actions">
-          <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
-          <a href="#montagem" class="btn btn-ghost">Regras de Montagem</a>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Massas Artesanais &bull; Forno Quentinho</p>
+          <h1>Momo's Pizzaria</h1>
+          <p class="subtitle">
+            Pizzas grandes de 8 fatias (até 2 ou 3 sabores), bordas, maionese caseira temperada,
+            porções e bebidas geladas em Cáceres - MT.
+          </p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+            <a href="#montagem" class="btn btn-ghost">Regras de Montagem</a>
+          </div>
+        </div>
+        <div class="hero-3d-card" aria-label="Visualizador 3D interativo da pizza">
+          <model-viewer
+            id="heroPizzaViewer"
+            src="assets/pizza.glb"
+            alt="Modelo 3D interativo da Pizza Artesanal Momo's Pizzaria"
+            camera-controls
+            auto-rotate
+            auto-rotate-delay="0"
+            rotation-per-second="24deg"
+            shadow-intensity="1"
+            exposure="1.05"
+            camera-orbit="0deg 58deg auto"
+            touch-action="pan-y"
+          >
+            <div class="mv-hint" slot="poster">Carregando Pizza 3D...</div>
+          </model-viewer>
+          <span class="hero-3d-badge">Arraste para girar em 360°</span>
         </div>
       </div>
     </div>
@@ -54,18 +70,6 @@
         />
       </div>
     </section>
-<div class="item-cardapio">
-  <model-viewer 
-    src="assets/modelos/prato.glb" 
-    alt="Visualização 3D do prato"
-    auto-rotate 
-    camera-controls 
-    ar
-    style="width: 100%; height: 300px; background-color: #f9f9f9; border-radius: 12px;">
-  </model-viewer>
-  <h3>Nome do Prato</h3>
-  <p>R$ 35,00</p>
-</div>
 
     <section id="montagem" class="info-strip">
       <div class="info-card">
@@ -98,6 +102,41 @@
       </div>
     </div>
   </aside>
+
+  <!-- Modal Visualizador 3D -->
+  <div class="modal-backdrop" id="modal3d" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal3dTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="tag" id="modal3dTag">Visualização 3D</span>
+          <h2 id="modal3dTitle">Pizza 3D</h2>
+        </div>
+        <button type="button" class="modal-close" id="closeModal3dBtn" aria-label="Fechar visualizador 3D">&times;</button>
+      </div>
+      <div class="modal-viewer-wrap">
+        <model-viewer
+          id="modalPizzaViewer"
+          src="assets/pizza.glb"
+          alt="Modelo 3D da pizza selecionada"
+          camera-controls
+          auto-rotate
+          shadow-intensity="1.1"
+          exposure="1.05"
+          camera-orbit="0deg 55deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+        ></model-viewer>
+        <span class="hero-3d-badge">Arraste para girar &bull; Pinça ou scroll para zoom</span>
+      </div>
+      <div class="modal-footer">
+        <p id="modal3dDesc" class="card-desc"></p>
+        <div class="modal-cta">
+          <span class="price" id="modal3dPrice"></span>
+          <button type="button" class="btn btn-primary" id="modal3dAddBtn">Adicionar ao pedido</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="container">
